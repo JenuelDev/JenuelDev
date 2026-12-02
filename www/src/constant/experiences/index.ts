@@ -5,7 +5,7 @@
 // an interview - leave the qualitative version if you are unsure.
 
 const vocphone = {
-    position: 'Senior Software Developer',
+    position: 'Senior Software Engineer',
     tab: 'Vocphone',
     company: 'Vocphone',
     workStart: 'Nov. 2021',
@@ -37,7 +37,7 @@ const vocphone = {
 };
 
 const webinarinc = {
-    position: 'Web Developer',
+    position: 'Software Engineer',
     tab: 'Webinarinc',
     company: 'Webinarinc',
     workStart: 'Mar. 2021',
@@ -64,7 +64,7 @@ const webinarinc = {
 
 const utalk2019 = {
     present: true,
-    position: 'Software Developer',
+    position: 'Software Engineer',
     tab: 'Utalk',
     company: 'Utalk',
     workStart: 'August 2019',
@@ -122,7 +122,7 @@ const dapayan2018 = {
 };
 
 const ilearn2018 = {
-    position: 'Designer and Web Programmer',
+    position: 'UI Designer & Web Programmer (OJT)',
     tab: 'iLearn',
     company: 'iLearn',
     workStart: 'September. 2018',
@@ -152,7 +152,7 @@ const ilearn2018 = {
 };
 
 const kcp = {
-    position: 'BS Information Technology',
+    position: 'Bachelor of Science in Information Technology',
     tab: 'KCP',
     company: 'Kings College of the Philippines',
     workStart: 'Aug. 2016',

@@ -9,7 +9,7 @@ import { Icon } from "@iconify/vue";
                 <div class="profile-hero-copy">
                     <p class="profile-hero-greeting">Hi, I'm Jenuel</p>
                     <h1 id="hero-heading">
-                        <span class="sr-only">Jenuel Ganawed: </span>Senior Full-Stack <em>Developer</em>
+                        <span class="sr-only">Jenuel Ganawed: </span>Senior Software <em>Engineer</em>
                     </h1>
                     <p class="profile-hero-description">
                         I build and maintain software applications, with professional experience since
@@ -52,7 +52,7 @@ import { Icon } from "@iconify/vue";
                             loading="eager"
                             fetchpriority="high"
                             decoding="async"
-                            alt="Jenuel Ganawed, senior full-stack developer"
+                            alt="Jenuel Ganawed, senior software engineer"
                         />
                     </div>
                     <figcaption>Jenuel Ganawed <span>Full-stack / Since 2018</span></figcaption>

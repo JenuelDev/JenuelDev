@@ -20,9 +20,9 @@ const router = createRouter({
             name: "AboutMe",
             component: AboutMe,
             meta: {
-                title: "Jenuel Ganawed | Senior Full-Stack Developer | Laravel, Vue, TypeScript",
+                title: "Jenuel Ganawed | Senior Software Engineer | Laravel, Vue, TypeScript",
                 description:
-                    "Jenuel Ganawed (JenuelDev) is a senior full-stack developer from the Philippines building software since 2018, including production web applications, APIs, and business systems in Laravel, Vue, and TypeScript. Currently employed; open to future opportunities.",
+                    "Jenuel Ganawed (JenuelDev) is a senior software engineer from the Philippines building software since 2018, including production web applications, APIs, and business systems in Laravel, Vue, and TypeScript. Currently employed; open to future opportunities.",
             },
         },
         {
@@ -30,7 +30,7 @@ const router = createRouter({
             name: "Contact",
             component: () => import("@/views/ContactMe/index.vue"),
             meta: {
-                title: "Contact Jenuel Ganawed | Senior Full-Stack Developer",
+                title: "Contact Jenuel Ganawed | Senior Software Engineer",
                 description:
                     "Get in touch with Jenuel Ganawed about senior full-stack, Laravel, and Vue roles, or to talk through a system that needs building or maintaining.",
             },

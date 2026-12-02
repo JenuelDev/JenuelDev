@@ -32,12 +32,11 @@ function isCurrentRole(exp: ExperienceItem) {
 <template>
     <section id="experience" v-scrollanimation class="work-experience mx-auto mb-90px">
         <header class="experience-heading">
-            <p v-scrollanimation class="experience-eyebrow">career history</p>
             <h2
                 v-scrollanimation
                 class="lg:text-size-44px md:text-size-38px text-size-28px font-600 text-[var(--primary)] tracking-tight"
             >
-                Experience <em>beyond the launch.</em>
+                Work <em>Experience</em>
             </h2>
             <p v-scrollanimation class="experience-intro">
                 Building and supporting production software since 2018, primarily in Laravel and Vue, for teams that

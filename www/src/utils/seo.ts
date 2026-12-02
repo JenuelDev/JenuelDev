@@ -8,7 +8,7 @@
 
 export const SITE_URL = "https://www.jenuel.dev";
 export const SITE_NAME = "JenuelDev";
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image-senior-software-engineer.png`;
 
 export interface SeoMeta {
     title?: string;
@@ -19,9 +19,9 @@ export interface SeoMeta {
 }
 
 const DEFAULTS = {
-    title: "Jenuel Ganawed | Senior Full-Stack Developer | Laravel, Vue, TypeScript",
+    title: "Jenuel Ganawed | Senior Software Engineer | Laravel, Vue, TypeScript",
     description:
-        "Jenuel Ganawed (JenuelDev) is a senior full-stack developer from the Philippines building software since 2018, including production web applications, APIs, and business systems in Laravel, Vue, and TypeScript.",
+        "Jenuel Ganawed (JenuelDev) is a senior software engineer from the Philippines building software since 2018, including production web applications, APIs, and business systems in Laravel, Vue, and TypeScript.",
 };
 
 function setMeta(selector: string, attr: "name" | "property", key: string, content: string) {

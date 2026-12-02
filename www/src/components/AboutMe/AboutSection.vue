@@ -13,7 +13,7 @@ import SvgDecoration from "./../SvgDecoration/SvgDecoration.vue";
 
         <div v-scrollanimation class="about-body text-lg leading-relaxed max-w-[770px]">
             <p>
-                I'm a senior software developer with professional experience
+                I'm a senior software engineer with professional experience
                 <strong>since 2018</strong> building and maintaining web, mobile, and desktop applications. My primary
                 stack is Laravel, Vue, TypeScript, PHP, MySQL, and PostgreSQL, with production experience in Flutter,
                 Electron, Node.js, and AI-assisted development workflows.
