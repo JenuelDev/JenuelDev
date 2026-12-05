@@ -50,11 +50,11 @@ const getSkill = (name: string, icon: string, des = ""): Skill => {
 
 const skillGroups = [
     {
-        title: "Primary",
-        level: "Daily, production depth",
+        title: "Web development",
+        level: "Full-stack applications",
         icon: "tabler:stack-front",
         description:
-            "The stack I work in every day and the one I'm strongest in. Most of my professional and personal systems are built on it.",
+            "I use these tools to build interfaces, design APIs, and work with relational data.",
         skills: [
             getSkill("PHP", "skill-icons:php-dark"),
             getSkill("laravel/Lumen", "material-icon-theme:laravel"),
@@ -112,10 +112,13 @@ const skillGroups = [
             getSkill("Angular", "skill-icons:angular-dark"),
             getSkill("Astro", "skill-icons:astro"),
             getSkill("Python", "skill-icons:python-dark"),
+            getSkill("Rust", "logos:rust", "A systems programming language that uses ownership to manage memory safely."),
+            getSkill("Go", "logos:go", "A compiled language with built-in concurrency for services and command-line tools."),
             getSkill("Ruby on Rails", "skill-icons:rails"),
             getSkill("CodeIgniter", "logos:codeigniter-icon"),
             getSkill("MongoDB", "skill-icons:mongodb"),
             getSkill("Supabase", "logos:supabase-icon"),
+            getSkill("Linux", "logos:linux-tux", "An open-source operating system used for development and hosting applications."),
             getSkill("Figma", "logos:figma"),
             getSkill("Artificial Intelligence", "mdi:robot"),
             getSkill("Claude Code", "simple-icons:anthropic"),
@@ -179,7 +182,7 @@ const skillGroups = [
             The tools <em>behind the work.</em>
         </h2>
         <p v-scrollanimation class="text-lg w-[100%] max-w-[770px] leading-7">
-            Grouped by how deeply I actually work with each one, rather than everything I have ever touched.
+            My toolkit spans web, mobile, and desktop development.
         </p>
         <div class="technical-skills-grid grid grid-cols-1 gap-22px mt-42px">
             <div v-scrollanimation class="technical-skill-card" v-for="group in skillGroups" :key="group.title">

@@ -6,7 +6,7 @@ const areas = [
         icon: "tabler:stack-2",
         title: "Full-stack applications",
         description:
-            "Laravel and Vue applications built around real business workflows, from data model through to the screens people use every day.",
+            "Business applications, from the database that holds the records to the screens people use every day.",
     },
     {
         icon: "tabler:server",
@@ -18,7 +18,7 @@ const areas = [
         icon: "tabler:layout-dashboard",
         title: "Frontend engineering",
         description:
-            "Responsive Vue applications with a maintainable component architecture and interfaces that hold up as features accumulate.",
+            "Responsive applications with a maintainable component architecture and interfaces that hold up as features accumulate.",
     },
     {
         icon: "tabler:tool",

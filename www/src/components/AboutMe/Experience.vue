@@ -18,11 +18,10 @@ interface ExperienceItem {
     certificate?: ExperienceCertificate;
 }
 
-const experiences = Experience as ExperienceItem[];
-
-function getDescriptionPoints(description: string | string[]) {
-    return Array.isArray(description) ? description : [description];
-}
+const experiences = (Experience as ExperienceItem[]).map((entry) => ({
+    ...entry,
+    details: Array.isArray(entry.des) ? entry.des : [entry.des],
+}));
 
 function isCurrentRole(exp: ExperienceItem) {
     return exp.workUntil.toLowerCase().includes("present");
@@ -39,8 +38,8 @@ function isCurrentRole(exp: ExperienceItem) {
                 Work <em>Experience</em>
             </h2>
             <p v-scrollanimation class="experience-intro">
-                Building and supporting production software since 2018, primarily in Laravel and Vue, for teams that
-                needed systems to keep working long after launch.
+                Since 2018, I've built and maintained software for businesses, from restaurant ordering systems to
+                learning platforms and customer-facing APIs.
             </p>
         </header>
 
@@ -53,7 +52,11 @@ function isCurrentRole(exp: ExperienceItem) {
                 :class="{ 'is-current': isCurrentRole(exp) }"
             >
                 <p class="experience-date">
-                    <span v-html="`${exp.workStart} - ${exp.workUntil}`"></span>
+                    {{ exp.workStart }} -
+                    <span :class="{ 'present-work': isCurrentRole(exp) }">
+                        <span v-if="isCurrentRole(exp)" class="present-dot" aria-hidden="true"></span>
+                        {{ exp.workUntil }}
+                    </span>
                 </p>
 
                 <span class="experience-track" aria-hidden="true"></span>
@@ -76,11 +79,12 @@ function isCurrentRole(exp: ExperienceItem) {
                         {{ exp.company }}
                     </p>
 
-                    <ul class="experience-summary">
-                        <li v-for="(item, itemIndex) in getDescriptionPoints(exp.des)" :key="itemIndex">
-                            {{ item }}
-                        </li>
-                    </ul>
+                    <details v-if="exp.details.length" class="experience-details">
+                        <summary>More details<span class="sr-only"> about {{ exp.company }}</span></summary>
+                        <ul>
+                            <li v-for="item in exp.details" :key="item">{{ item }}</li>
+                        </ul>
+                    </details>
 
                     <ul v-if="exp.technologies?.length" class="experience-tech">
                         <li v-for="tech in exp.technologies" :key="tech">{{ tech }}</li>
@@ -115,15 +119,22 @@ function isCurrentRole(exp: ExperienceItem) {
     margin-top: 12px;
     font-size: 14px;
 }
-.experience-summary {
-    padding: 0;
-    margin: 20px 0;
-    list-style: none;
-    font-size: 15px;
-    line-height: 1.7;
+.experience-details {
+    margin-top: 12px;
 }
-.experience-summary li {
-    margin-bottom: 10px;
+.experience-details summary {
+    display: list-item;
+    width: fit-content;
+    cursor: pointer;
+    color: var(--primary);
+    font-size: 14px;
+}
+.experience-details ul {
+    list-style: disc;
+    padding-inline-start: 1.25em;
+    margin-top: 10px;
+    line-height: 1.7;
+    color: var(--lightSlate);
 }
 .experience-tech {
     list-style: none;

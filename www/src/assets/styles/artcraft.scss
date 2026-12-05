@@ -353,17 +353,14 @@ button {
 .portfolio-page > section:has(.technical-skills-grid)::before {
     content: "03 / Core technology" !important;
 }
-.portfolio-page > .offer-section::before {
-    content: "04 / Expertise" !important;
-}
 .portfolio-page > .about-section::before {
-    content: "05 / Behind the work" !important;
+    content: "04 / Behind the work" !important;
 }
 .portfolio-page > .latest-articles::before {
-    content: "06 / Journal" !important;
+    content: "05 / Journal" !important;
 }
 .portfolio-page > .credentials::before {
-    content: "07 / Continued learning" !important;
+    content: "06 / Continued learning" !important;
 }
 .portfolio-page .experience-heading {
     text-align: left;
@@ -396,6 +393,49 @@ button {
     font: 11px var(--craft-mono);
     line-height: 1.6;
 }
+.portfolio-page .experience-date .present-work {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-inline-start: 6px;
+    color: var(--primary);
+    font-weight: 700;
+
+}
+.present-dot {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: currentColor;
+
+    @media (prefers-reduced-motion: no-preference) {
+        animation: present-dot-beat 1.6s ease-in-out infinite;
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border: 1px solid currentColor;
+            border-radius: inherit;
+            animation: present-dot-ring 1.6s ease-out infinite;
+        }
+    }
+}
+@keyframes present-dot-beat {
+    0%, 100% { transform: scale(0.85); }
+    40% { transform: scale(1.2); }
+}
+@keyframes present-dot-ring {
+    from {
+        transform: scale(1);
+        opacity: 0.9;
+    }
+    to {
+        transform: scale(2.6);
+        opacity: 0;
+    }
+}
 .portfolio-page .experience-track {
     display: none;
 }
@@ -412,9 +452,6 @@ button {
     letter-spacing: -0.025em;
 }
 .portfolio-page .experience-company {
-    color: var(--lightSlate);
-}
-.portfolio-page .experience-summary {
     color: var(--lightSlate);
 }
 .portfolio-page .technical-skill-card,
@@ -467,7 +504,7 @@ button {
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
-.portfolio-page .contact-section {
+.portfolio-page > section.contact-section {
     padding: 100px 40px;
     text-align: center;
     position: relative;
@@ -631,7 +668,7 @@ button {
         grid-column: 1;
         grid-row: 2;
     }
-    .portfolio-page .contact-section {
+    .portfolio-page > section.contact-section {
         padding: 72px 20px;
     }
     .craft-footer-grid {

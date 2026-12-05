@@ -19,9 +19,9 @@ export interface SeoMeta {
 }
 
 const DEFAULTS = {
-    title: "Jenuel Ganawed | Senior Software Engineer | Laravel, Vue, TypeScript",
+    title: "Jenuel Ganawed | Senior Software Engineer",
     description:
-        "Jenuel Ganawed (JenuelDev) is a senior software engineer from the Philippines building software since 2018, including production web applications, APIs, and business systems in Laravel, Vue, and TypeScript.",
+        "Jenuel Ganawed (JenuelDev) is a senior software engineer from the Philippines who has built and maintained web, mobile, and desktop applications since 2018.",
 };
 
 function setMeta(selector: string, attr: "name" | "property", key: string, content: string) {

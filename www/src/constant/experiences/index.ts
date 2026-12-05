@@ -9,10 +9,10 @@ const vocphone = {
     tab: 'Vocphone',
     company: 'Vocphone',
     workStart: 'Nov. 2021',
-    workUntil: '<span class="present-work">Present</span>',
+    workUntil: 'Present',
     des: [
         // TODO(metric): how many production applications do you own or maintain?
-        'Develop and maintain production web applications using Laravel, Vue, PHP, TypeScript, and SQL.',
+        'Build and maintain web applications for Vocphone customers and internal teams.',
         // TODO(metric): rough number of users or teams these workflows serve?
         'Design and implement APIs, business workflows, and third-party integrations used by customers and internal teams.',
         // TODO(metric): a before/after on a performance or reliability fix lands well here.
@@ -36,10 +36,10 @@ const vocphone = {
     timeline_icon: 'tabler:briefcase',
 };
 
-const webinarinc = {
+const revDojo = {
     position: 'Software Engineer',
-    tab: 'Webinarinc',
-    company: 'Webinarinc',
+    tab: 'RevDojo',
+    company: 'RevDojo (formerly known as Webinarinc)',
     workStart: 'Mar. 2021',
     workUntil: 'Nov. 2021',
     des: [
@@ -57,7 +57,7 @@ const webinarinc = {
         'HTML5',
         'MySQL',
     ],
-    url: 'https://webinarinc.com/',
+    url: 'https://www.revdojo.com/',
     logo: '/images/experience-logos/webinarinc.jpg',
     timeline_icon: 'tabler:code',
 };
@@ -178,4 +178,4 @@ const kcp = {
     logo: '/images/experience-logos/kcp.png',
     timeline_icon: 'tabler:school',
 };
-export default [vocphone, webinarinc, utalk2019, dapayan2018, ilearn2018, kcp];
+export default [vocphone, revDojo, utalk2019, dapayan2018, ilearn2018, kcp];

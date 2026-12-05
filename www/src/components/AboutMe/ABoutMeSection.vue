@@ -7,9 +7,9 @@ import { Icon } from "@iconify/vue";
         <section id="about-me" class="craft-hero" aria-labelledby="hero-heading">
             <div class="profile-hero-layout">
                 <div class="profile-hero-copy">
-                    <p class="profile-hero-greeting">Hi, I'm Jenuel</p>
+                    <p class="profile-hero-greeting">Hi, I'm Jenuel, and I am a</p>
                     <h1 id="hero-heading">
-                        <span class="sr-only">Jenuel Ganawed: </span>Senior Software <em>Engineer</em>
+                        <span class="sr-only">Jenuel Ganawed: </span>Senior Software <span class="hero-title-role">Engineer</span>
                     </h1>
                     <p class="profile-hero-description">
                         I build and maintain software applications, with professional experience since
@@ -131,10 +131,13 @@ h1 {
     font: 600 clamp(32px, 4vw, 52px) / 1.05 var(--craft-heading);
     letter-spacing: -0.045em;
 }
-h1 em {
+.hero-title-role {
     display: block;
     color: var(--white);
-    font-size: 1.1em;
+    font-size: 1.55em;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 1;
 }
 .profile-hero-description {
     margin: 0 0 30px;

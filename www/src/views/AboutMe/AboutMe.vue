@@ -4,7 +4,6 @@ import Experience from "@/components/AboutMe/Experience.vue";
 import AboutMeSection from "./../../components/AboutMe/ABoutMeSection.vue";
 import AboutSection from "@/components/AboutMe/AboutSection.vue";
 import TechnicalSkills from "./../../components/AboutMe/TechnicalSkills.vue";
-import WhatIWorkOn from "./../../components/AboutMe/WhatIWorkOn.vue";
 import Projects from "@/components/AboutMe/Projects.vue";
 import Achievements from "@/components/AboutMe/Achievements.vue";
 import LatestArticles from "@/components/AboutMe/LatestArticles.vue";
@@ -15,7 +14,6 @@ const sectionLinks = [
     { id: "experience", label: "Experience" },
     { id: "projects", label: "Personal Projects" },
     { id: "technical-skills", label: "Core technology" },
-    { id: "expertise", label: "Expertise" },
     { id: "about", label: "About" },
     { id: "latest-articles", label: "Journal" },
     { id: "achievements", label: "Certificates" },
@@ -61,7 +59,6 @@ onUnmounted(() => {
         <Experience />
         <Projects />
         <TechnicalSkills />
-        <WhatIWorkOn />
         <AboutSection />
         <LatestArticles />
         <Achievements />
