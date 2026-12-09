@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Project from "@/constant/projects";
+import archive from "@/constant/code-challenges-page";
 import { Icon } from "@iconify/vue";
 </script>
 <template>
@@ -99,9 +100,15 @@ import { Icon } from "@iconify/vue";
                 </details>
             </article>
         </div>
-        <router-link to="/project-archives" class="archive-link"
-            >View more projects and open-source work <span aria-hidden="true">→</span></router-link
-        >
+        <router-link to="/project-archives" class="archive-link">
+            <span class="archive-link-text">
+                <span class="archive-link-overline"
+                    >Project archive · {{ archive.challenges.length }} projects & experiments</span
+                >
+                <span class="archive-link-title">View more projects and open-source work</span>
+            </span>
+            <span class="archive-link-arrow" aria-hidden="true"><Icon icon="tabler:arrow-right" /></span>
+        </router-link>
     </section>
 </template>
 <style scoped lang="scss">
@@ -271,13 +278,57 @@ import { Icon } from "@iconify/vue";
     font-size: 13px;
 }
 .archive-link {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
     border-top: 1px solid var(--craft-line);
-    padding: 24px 32px;
+    padding: 36px 32px;
     color: var(--white);
+    transition: background-color 0.25s;
+    &:hover,
+    &:focus-visible {
+        background: color-mix(in srgb, var(--primary) 8%, transparent);
+    }
+}
+.archive-link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.archive-link-overline {
+    color: var(--primary);
     font: 11px var(--craft-mono);
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
+}
+.archive-link-title {
+    font: 600 clamp(22px, 3.2vw, 34px) / 1.1 var(--craft-heading);
+    letter-spacing: -0.03em;
+}
+.archive-link-arrow {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    font-size: 28px;
+    transition:
+        background-color 0.25s,
+        color 0.25s;
+    svg {
+        transition: transform 0.25s;
+    }
+}
+.archive-link:hover .archive-link-arrow,
+.archive-link:focus-visible .archive-link-arrow {
+    background: var(--primary);
+    color: var(--background);
+    svg {
+        transform: translateX(4px);
+    }
 }
 @media (max-width: 700px) {
     .craft-project-grid {
@@ -298,6 +349,14 @@ import { Icon } from "@iconify/vue";
     }
     .project-tech {
         padding-inline: 20px;
+    }
+    .archive-link {
+        padding-block: 28px;
+    }
+    .archive-link-arrow {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
     }
     .project-features {
         grid-template-columns: 1fr;

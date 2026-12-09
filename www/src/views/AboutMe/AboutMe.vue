@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref } from "vue";
 import Experience from "@/components/AboutMe/Experience.vue";
 import AboutMeSection from "./../../components/AboutMe/ABoutMeSection.vue";
 import AboutSection from "@/components/AboutMe/AboutSection.vue";
@@ -19,39 +18,6 @@ const sectionLinks = [
     { id: "achievements", label: "Certificates" },
     { id: "contact", label: "Get in touch" },
 ];
-const activeSection = ref("");
-let sections: HTMLElement[] = [];
-let scrollFrame = 0;
-
-function updateActiveSection() {
-    scrollFrame = 0;
-    const viewingLine = Math.max(64, window.innerHeight * 0.25);
-    let current = "";
-    for (const section of sections) {
-        const bounds = section.getBoundingClientRect();
-        if (bounds.top <= viewingLine && bounds.bottom > 64) current = section.id;
-    }
-    activeSection.value = current;
-}
-
-function scheduleSectionUpdate() {
-    if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateActiveSection);
-}
-
-onMounted(() => {
-    sections = sectionLinks
-        .map(({ id }) => document.getElementById(id))
-        .filter((section): section is HTMLElement => section !== null);
-    updateActiveSection();
-    window.addEventListener("scroll", scheduleSectionUpdate, { passive: true });
-    window.addEventListener("resize", scheduleSectionUpdate);
-});
-
-onUnmounted(() => {
-    window.removeEventListener("scroll", scheduleSectionUpdate);
-    window.removeEventListener("resize", scheduleSectionUpdate);
-    window.cancelAnimationFrame(scrollFrame);
-});
 </script>
 <template>
     <div class="portfolio-page">
@@ -63,7 +29,7 @@ onUnmounted(() => {
         <LatestArticles />
         <Achievements />
         <CtaSection />
-        <ScrollSectionRail :sections="sectionLinks" :active-section="activeSection" />
+        <ScrollSectionRail :sections="sectionLinks" />
     </div>
 </template>
 <style lang="scss">

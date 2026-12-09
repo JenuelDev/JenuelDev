@@ -5,7 +5,6 @@ import archive from "@/constant/code-challenges-page";
 import { archivePresentation } from "@/constant/archive-presentation";
 import { Icon } from "@iconify/vue";
 import ScrollSectionRail from "@/components/ScrollSectionRail.vue";
-import { onMounted, onUnmounted, ref } from "vue";
 
 const projects = archive.challenges.map((project, index) => ({ project, visual: archivePresentation(project, index) }));
 const sections = [
@@ -13,31 +12,6 @@ const sections = [
     { id: "project-lineup", label: "The lineup" },
     { id: "archive-next", label: "Keep exploring" },
 ];
-const activeSection = ref("archive-intro");
-let frame = 0;
-function updateSection() {
-    frame = 0;
-    const viewingLine = Math.max(64, window.innerHeight * 0.25);
-    let current = "archive-intro";
-    for (const section of sections) {
-        const element = document.getElementById(section.id);
-        if (element && element.getBoundingClientRect().top <= viewingLine) current = section.id;
-    }
-    activeSection.value = current;
-}
-function scheduleUpdate() {
-    if (!frame) frame = requestAnimationFrame(updateSection);
-}
-onMounted(() => {
-    updateSection();
-    window.addEventListener("scroll", scheduleUpdate, { passive: true });
-    window.addEventListener("resize", scheduleUpdate);
-});
-onUnmounted(() => {
-    cancelAnimationFrame(frame);
-    window.removeEventListener("scroll", scheduleUpdate);
-    window.removeEventListener("resize", scheduleUpdate);
-});
 </script>
 <template>
     <div class="archive-route">
@@ -113,7 +87,7 @@ onUnmounted(() => {
                 </div>
             </section>
         </CraftPage>
-        <ScrollSectionRail path="/project-archives" :sections="sections" :active-section="activeSection" />
+        <ScrollSectionRail :sections="sections" page-title />
     </div>
 </template>
 
