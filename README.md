@@ -46,11 +46,11 @@ See [docs](docs/README.md) for local setup, architecture, deployment configurati
 ### 🚨 Latest Blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Before You Rebuild an App, Try Contributing to It](https://blog.jenuel.dev/blog/before-you-rebuild-an-app-try-contributing-to-it)
 - [AI Is Making Rust, Go, C, and C++ Easier to Ship to Production](https://blog.jenuel.dev/blog/ai-is-making-rust-go-c-and-cpp-easier-to-ship)
 - [AI Made Rust Practical. Laravel Rust Is the Proof.](https://blog.jenuel.dev/blog/ai-made-rust-practical-laravel-rust-backend)
 - [The State of AI in Software Development in 2026: Agents, Productivity, and the Verification Bottleneck](https://blog.jenuel.dev/blog/state-of-ai-software-development-2026)
 - [Why I Switched to Zed, and Why You Should Too](https://blog.jenuel.dev/blog/why-i-switched-to-zed-and-why-you-should-too)
-- [How I Stopped Burning Through My Codex Usage Limit](https://blog.jenuel.dev/blog/how-i-stopped-burning-through-my-codex-usage-limit)
 <!-- BLOG-POST-LIST:END -->
 
 ### Personal Works
